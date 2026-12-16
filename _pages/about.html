@@ -33,6 +33,21 @@ redirect_from:
 <text x="260" y="277" text-anchor="middle" fill="#c0eadf" font-size="11" letter-spacing="5">MEANING</text>
 <g fill="#f8cb89"><circle cx="139" cy="119" r="4"/><circle cx="383" cy="305" r="4"/></g></svg></div>
 <section id="research"><small>01 &nbsp; / &nbsp; Research</small><h2>Selected work</h2>
+<article class="panel split feature" id="multilingual-rag">
+<div><small>Featured project · Python · 2026</small>
+<h3>Multilingual RAG evaluation</h3>
+<p>Can a search system find the right policy and still give the wrong answer? I tested 64 questions in English, Urdu, Arabic and Spanish against 12 fictional university policies written in English.</p>
+<p>Adding a multilingual glossary to BM25 helped the reader answer 36 more questions correctly. It also led to eight more answers where the evidence was missing.</p>
+<a class="btn primary" href="https://github.com/waheedehmad/multilingual-rag-eval">View code and results on GitHub ↗</a></div>
+<div class="flow"><div><b>When does the library open on weekends?</b><span dir="rtl" lang="ar">متى تفتح المكتبة في عطلة نهاية الأسبوع؟</span></div>
+<div><b>Retrieved policy · P07</b>The library closes on weekends at 17:00.</div>
+<div><b>The reader answered 17:00</b>The policy gives a closing time. The opening time is unknown.</div>
+<details style="text-align:left"><summary>Compare offline results</summary>
+<table style="width:100%;text-align:left;font-size:14px"><thead><tr><th scope="col">Outcome</th><th scope="col">BM25</th><th scope="col">BM25 + glossary</th></tr></thead><tbody>
+<tr><th scope="row">Correct answer and citation</th><td>12/48</td><td>48/48</td></tr>
+<tr><th scope="row">Correctly declined to answer</th><td>13/16</td><td>5/16</td></tr></tbody></table>
+<p>Both runs used the same rule-based reader. I developed the glossary on these examples, so the scores describe this small synthetic dataset.</p></details></div>
+</article>
 <div class="panel split feature"><div><small>Master’s thesis · NUST · 2022</small><h3>Discovering topics in Urdu text</h3><p>Can a model group Urdu documents by meaning when writers use different words for the same idea? I adapted an Arabic topic modeling approach based on AraBERT to Urdu using UrduBERT embeddings.</p><p>I built and preprocessed an Urdu corpus, then compared three approaches using four measures of topic coherence.</p><button class="primary" data-open="thesis">Read the thesis overview ↗</button></div>
 <div class="flow"><div><b>Urdu corpus</b>Text preparation and tokenization</div><span>↓ &nbsp; Three approaches &nbsp; ↓</span><div class="models"><div><b>BERTopic</b>UrduBERT</div><div><b>LDA</b>Word counts</div><div><b>NMF</b>Matrix factors</div></div><span>↓ &nbsp; Evaluation &nbsp; ↓</span><div><b>Topic coherence</b>How closely do the words in each topic relate?</div></div></div>
 <div class="row actions" id="filters"><button aria-pressed="true" data-filter="all">All projects</button><button aria-pressed="false" data-filter="nlp">Language</button><button aria-pressed="false" data-filter="vision">Computer vision</button><button aria-pressed="false" data-filter="health">Healthcare</button></div>
